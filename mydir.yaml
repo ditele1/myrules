@@ -6,6 +6,7 @@ payload:
   - DOMAIN-SUFFIX,play.t002.ottcn.com
   - DOMAIN-SUFFIX,ottcn.com
   - DOMAIN,api.installer.xiaomi.com
+  - DOMAIN,alist.909086.xyz
   
   # 配合之前的腾讯语音接口
   - DOMAIN-SUFFIX,voice.qq.com
