@@ -7,8 +7,56 @@ payload:
   - DOMAIN-SUFFIX,ottcn.com
   - DOMAIN,api.installer.xiaomi.com
   - DOMAIN,alist.909086.xyz
-  
-  # 配合之前的腾讯语音接口
+  # PlayStation 官网、商店、账号、PSN 和游戏下载
+  - DOMAIN-SUFFIX,playstation.com
+  - DOMAIN-SUFFIX,playstation.com.cn
+  - DOMAIN-SUFFIX,playstation.net
+  - DOMAIN-SUFFIX,playstationnetwork.com
+  - DOMAIN-SUFFIX,sonyentertainmentnetwork.com
+  - DOMAIN-SUFFIX,sonyinteractive.com
+  - DOMAIN-SUFFIX,playstation
+# 语音、播控、小米安装器和 AList
+  - DOMAIN-SUFFIX,ottcn.com
+  - DOMAIN,api.installer.xiaomi.com
+  - DOMAIN,alist.909086.xyz
+  - DOMAIN-SUFFIX,voice.qq.com
+  - DOMAIN-SUFFIX,aisee.tv
+# 微信和抖音
+  - DOMAIN-SUFFIX,weixin.qq.com
+  - DOMAIN-SUFFIX,wechat.com
+  - DOMAIN-SUFFIX,douyin.com
+  - DOMAIN-SUFFIX,douyinpic.com
+  - DOMAIN-SUFFIX,douyinvod.com
+# 常见 PT 站和 Tracker
+  - DOMAIN-SUFFIX,m-team.cc
+  - DOMAIN-SUFFIX,m-team.io
+  - DOMAIN,tra99.manfuz.co
+  - DOMAIN-SUFFIX,pterclub.com
+  - DOMAIN-SUFFIX,pterclub.net
+  - DOMAIN-SUFFIX,audiences.me
+  - DOMAIN-SUFFIX,hdsky.me
+  - DOMAIN-SUFFIX,hdhome.org
+  - DOMAIN-SUFFIX,hddolby.com
+  - DOMAIN-SUFFIX,uhddolby.com
+  - DOMAIN-SUFFIX,hdchina.org
+  - DOMAIN-SUFFIX,ourbits.club
+  - DOMAIN-SUFFIX,keepfrds.com
+  - DOMAIN-SUFFIX,springsunday.net
+  - DOMAIN-SUFFIX,totheglory.im
+  - DOMAIN-SUFFIX,chdbits.xyz
+  - DOMAIN,tracker.ptchdbits.co
+  - DOMAIN-SUFFIX,hhanclub.net
+  - DOMAIN-SUFFIX,hdfans.org
+  - DOMAIN-SUFFIX,ubits.club
+  - DOMAIN-SUFFIX,btschool.club
+  - DOMAIN-SUFFIX,open.cd
+  - DOMAIN-SUFFIX,tjupt.org
+  - DOMAIN-SUFFIX,zhuque.in
+  - DOMAIN-SUFFIX,agsvpt.cn
+  - DOMAIN-SUFFIX,agsvpt.work
+  - DOMAIN,agsvpt.trackers.work
+
+# 配合之前的腾讯语音接口
   - DOMAIN-SUFFIX,voice.qq.com
   - DOMAIN-SUFFIX,dialog.voice.qq.com
   - DOMAIN-SUFFIX,aisee.tv
