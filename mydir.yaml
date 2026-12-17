@@ -1,5 +1,5 @@
 payload:
-  # 语音与播控鉴权核心域名（重点放行）
+  # 语音与播控鉴权核心域名
   - DOMAIN,vvoice.play.t002.ottcn.com
   - DOMAIN,othstr.play.t002.ottcn.com
   - DOMAIN,btrace.play.t002.ottcn.com
@@ -7,6 +7,10 @@ payload:
   - DOMAIN-SUFFIX,ottcn.com
   - DOMAIN,api.installer.xiaomi.com
   - DOMAIN,alist.909086.xyz
+  - DOMAIN-SUFFIX,voice.qq.com
+  - DOMAIN-SUFFIX,dialog.voice.qq.com
+  - DOMAIN-SUFFIX,aisee.tv
+
   # PlayStation 官网、商店、账号、PSN 和游戏下载
   - DOMAIN-SUFFIX,playstation.com
   - DOMAIN-SUFFIX,playstation.com.cn
@@ -15,19 +19,15 @@ payload:
   - DOMAIN-SUFFIX,sonyentertainmentnetwork.com
   - DOMAIN-SUFFIX,sonyinteractive.com
   - DOMAIN-SUFFIX,playstation
-# 语音、播控、小米安装器和 AList
-  - DOMAIN-SUFFIX,ottcn.com
-  - DOMAIN,api.installer.xiaomi.com
-  - DOMAIN,alist.909086.xyz
-  - DOMAIN-SUFFIX,voice.qq.com
-  - DOMAIN-SUFFIX,aisee.tv
-# 微信和抖音
+
+  # 微信和抖音
   - DOMAIN-SUFFIX,weixin.qq.com
   - DOMAIN-SUFFIX,wechat.com
   - DOMAIN-SUFFIX,douyin.com
   - DOMAIN-SUFFIX,douyinpic.com
   - DOMAIN-SUFFIX,douyinvod.com
-# 常见 PT 站和 Tracker
+
+  # 常见 PT 站和 Tracker
   - DOMAIN-SUFFIX,m-team.cc
   - DOMAIN-SUFFIX,m-team.io
   - DOMAIN,tra99.manfuz.co
@@ -55,8 +55,3 @@ payload:
   - DOMAIN-SUFFIX,agsvpt.cn
   - DOMAIN-SUFFIX,agsvpt.work
   - DOMAIN,agsvpt.trackers.work
-
-# 配合之前的腾讯语音接口
-  - DOMAIN-SUFFIX,voice.qq.com
-  - DOMAIN-SUFFIX,dialog.voice.qq.com
-  - DOMAIN-SUFFIX,aisee.tv
