@@ -19,6 +19,9 @@ payload:
   - DOMAIN-SUFFIX,sonyentertainmentnetwork.com
   - DOMAIN-SUFFIX,sonyinteractive.com
   - DOMAIN-SUFFIX,playstation
+  # 对时网站
+  - DOMAIN-SUFFIX,pool.ntp.org
+  - DOMAIN-SUFFIX,time.nist.gov
 
   # 微信和抖音
   - DOMAIN-SUFFIX,weixin.qq.com
