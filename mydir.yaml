@@ -7,6 +7,7 @@ payload:
   - DOMAIN-SUFFIX,ottcn.com
   - DOMAIN,api.installer.xiaomi.com
   - DOMAIN-SUFFIX,909086.xyz
+  - DOMAIN-SUFFIX,cloudflare.com
   - DOMAIN-SUFFIX,voice.qq.com
   - DOMAIN-SUFFIX,dialog.voice.qq.com
   - DOMAIN-SUFFIX,aisee.tv
